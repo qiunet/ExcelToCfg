@@ -1,17 +1,21 @@
 {
   "compilerOptions": {
-    "moduleResolution": "node",
+    "moduleResolution": "node10",
     "target": "ESNext",
     "module": "commonjs",
     "declaration": true,
     "importHelpers": true,
     "jsx": "preserve",
-      "paths": {},
+    "paths": {},
     "esModuleInterop": true,
     "resolveJsonModule": true,
+    "rootDir": "./src",
     "outDir": "./lib",
-    "strict": true
+    "strict": true,
+    "types": ["node"],
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0"
   },
-    "include": ["src"],
-    "exclude": ["node_modules", "**/__tests__/*"]
+  "include": ["src"],
+  "exclude": ["node_modules", "**/__tests__/*"]
 }
